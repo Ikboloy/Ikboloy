@@ -23,5 +23,12 @@ Become a DevOps Engineer and AI Engineer.
 - Git
 - GitHub
 
+## 🧠 Featured Project
+
+### [NeuroSignal AI](projects/neurosignal-ai)
+Interactive neuroscience-inspired signal lab: synthetic waveform generation, Welch spectra, Random Forest classification, baseline comparison, and reproducible evaluation. Built with Python, SciPy, scikit-learn, Streamlit and Plotly. **Educational synthetic-data prototype; not validated on human EEG.**
+
+[Code & setup](projects/neurosignal-ai) · [Model card](projects/neurosignal-ai/MODEL_CARD.md) · [Evaluation](projects/neurosignal-ai/reports/evaluation.json)
+
 ## 📫 Contact
 Email: sobirovaiqbola4@gmail.com

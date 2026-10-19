@@ -1,0 +1,22 @@
+name: NeuroSignal AI tests
+on:
+  push:
+    paths: ['projects/neurosignal-ai/**', '.github/workflows/neurosignal-tests.yml']
+  pull_request:
+    paths: ['projects/neurosignal-ai/**', '.github/workflows/neurosignal-tests.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/neurosignal-ai
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python evaluate.py
