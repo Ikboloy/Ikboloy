@@ -23,6 +23,17 @@ Become a DevOps Engineer and AI Engineer.
 - Git
 - GitHub
 
+## 🌐 AI Portfolio
+
+[Explore all projects](https://ikboloy.github.io/projects/) · [Portfolio home](https://ikboloy.github.io/)
+
+| Project | Focus | Source |
+| --- | --- | --- |
+| NeuroSignal AI | Synthetic rhythm classification and evaluation | [Code](https://github.com/Ikboloy/Ikboloy/tree/main/projects/neurosignal-ai) |
+| Document Assistant | PDF retrieval and source evidence | [Code](https://github.com/Ikboloy/document-assistant) |
+| ModelScope | Prediction monitoring and feature drift | [Code](https://github.com/Ikboloy/ai-model-monitoring) |
+| Iris TFLite | Neural-network coursework and model conversion | [Code](https://github.com/Ikboloy/iris-tflite-classifier) |
+
 ## 🧠 Featured Project
 
 ### [NeuroSignal AI](projects/neurosignal-ai)
