@@ -4,6 +4,8 @@
 
 🌍 I am from **Uzbekistan** and currently living in **South Korea**.
 
+🏢 I currently work at **주식회사 한국키네티코엔지니어링**.
+
 💻 I am passionate about:
 - DevOps
 - Cloud Computing
