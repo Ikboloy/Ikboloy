@@ -1,0 +1,17 @@
+name: Rhythm AI tests
+on:
+  push:
+    paths: ['projects/rhythm-ai/**', '.github/workflows/rhythm-tests.yml']
+  pull_request:
+    paths: ['projects/rhythm-ai/**', '.github/workflows/rhythm-tests.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test projects/rhythm-ai/test.js

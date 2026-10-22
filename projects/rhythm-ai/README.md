@@ -4,6 +4,16 @@ A local-first prototype for studying personalized break reminders. Created by So
 
 **Stage:** instrumented prototype; no human study results, no trained ML model, no claim of stress reduction or research novelty.
 
+## Screenshot
+
+![Rhythm AI in a fresh browser session](docs/screenshots/app.jpg)
+
+*Actual local browser preview with an empty history; no participant data is shown.*
+
+## Results and current status
+
+Six automated policy tests pass. The interface supports session timing and JSON export. No human study has been performed, so there is no measured productivity, mood or stress benefit.
+
 ## Run
 
 Download this folder, then run from inside it:

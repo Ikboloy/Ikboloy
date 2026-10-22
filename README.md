@@ -1,46 +1,44 @@
-# 👋 Hi, I'm Sobirova Ikboloy
+# Hi, I'm Sobirova Ikboloy
 
-🎓 I graduated in **Computer Engineering** from **Keimyung University** (South Korea).
+Computer Engineering graduate of **Keimyung University**, based in South Korea. I build practical AI applications with reproducible tests, visible evidence and documented limitations.
 
-🌍 I am from **Uzbekistan** and currently living in **South Korea**.
+[Portfolio](https://ikboloy.github.io/) · [Project details](https://ikboloy.github.io/projects/) · [Email](mailto:sobirovaiqbola4@gmail.com)
 
-🏢 I currently work as a **Developer** at **주식회사 한국키네티코엔지니어링**.
+## Featured applications
 
-💻 I am passionate about:
-- DevOps
-- Cloud Computing
-- Artificial Intelligence
-- Machine Learning
-- Software Development
-
-🌱 My Goal
-Become a DevOps Engineer and AI Engineer.
-
-## 🛠️ Technologies
-- Python
-- C
-- Java
-- Git
-- GitHub
-
-## 🌐 AI Portfolio
-
-[Explore all projects](https://ikboloy.github.io/projects/) · [Portfolio home](https://ikboloy.github.io/)
-
-| Project | Focus | Source |
+| Project | What it demonstrates | Evidence |
 | --- | --- | --- |
-| Rhythm AI | Personalized break-reminder research prototype | [Code](projects/rhythm-ai) |
-| NeuroSignal AI | Synthetic rhythm classification and evaluation | [Code](https://github.com/Ikboloy/Ikboloy/tree/main/projects/neurosignal-ai) |
-| Document Assistant | PDF retrieval and source evidence | [Code](https://github.com/Ikboloy/document-assistant) |
-| ModelScope | Prediction monitoring and feature drift | [Code](https://github.com/Ikboloy/ai-model-monitoring) |
-| Iris TFLite | Neural-network coursework and model conversion | [Code](https://github.com/Ikboloy/iris-tflite-classifier) |
+| [Document Assistant](https://github.com/Ikboloy/document-assistant) | PDF retrieval, source-page exports and optional cited AI answers | 13 tests; reproducible EN/KR retrieval benchmark |
+| [ModelScope](https://github.com/Ikboloy/ai-model-monitoring) | Prediction API, latency/error monitoring, PSI drift and CSV/JSON reports | 11 backend tests; frontend build; held-out Iris result 40/45 |
+| [NeuroSignal AI](projects/neurosignal-ai) | Interactive synthetic signal analysis and baseline comparison | 9 tests; 76.88% RF accuracy on a high-noise synthetic stress set |
+| [Rhythm AI](projects/rhythm-ai) | Browser-local work sessions and fixed/adaptive break reminders | 6 tests; research protocol; no human-study outcomes yet |
 
-## 🧠 Featured Project
+### Document Assistant
+Find passages in a PDF and inspect the original source pages. Search runs without an API key; optional generation requires your own key. Lexical retrieval can return irrelevant passages, so the benchmark reports false matches openly.
 
-### [NeuroSignal AI](projects/neurosignal-ai)
-Interactive neuroscience-inspired signal lab: synthetic waveform generation, Welch spectra, Random Forest classification, baseline comparison, and reproducible evaluation. Built with Python, SciPy, scikit-learn, Streamlit and Plotly. **Educational synthetic-data prototype; not validated on human EEG.**
+[Setup, screenshots and results](https://github.com/Ikboloy/document-assistant)
 
-[Code & setup](projects/neurosignal-ai) · [Model card](projects/neurosignal-ai/MODEL_CARD.md) · [Evaluation](projects/neurosignal-ai/reports/evaluation.json)
+### ModelScope
+Serve a real Iris classifier and inspect its recorded prediction attempts. Demo traffic is labeled; missing ground-truth labels mean live accuracy is not measured.
 
-## 📫 Contact
-Email: sobirovaiqbola4@gmail.com
+[Setup, screenshots and monitoring definitions](https://github.com/Ikboloy/ai-model-monitoring)
+
+### NeuroSignal AI
+Generate synthetic rhythms, inspect spectra and compare a Random Forest with a bandpower baseline. The easy synthetic test scores 100%, but high-noise performance drops. **No human EEG, emotion or clinical inference is validated.**
+
+[Setup](projects/neurosignal-ai) · [Evaluation report](projects/neurosignal-ai/reports/evaluation.json) · [Model card](projects/neurosignal-ai/MODEL_CARD.md)
+
+### Rhythm AI
+![Rhythm AI browser interface](projects/rhythm-ai/docs/screenshots/app.jpg)
+
+A working browser prototype for a future study of break-reminder timing. Self-reported energy and session history drive a transparent rule; this is **not a trained emotion-prediction model**.
+
+[Run locally](projects/rhythm-ai#run) · [Protocol](projects/rhythm-ai/PROTOCOL.md)
+
+## Engineering focus
+Python · JavaScript/React · FastAPI · Streamlit · scikit-learn · SQLite · GitHub Actions
+
+I currently work as a Developer at **주식회사 한국키네티코엔지니어링**. These are personal portfolio projects, not my employer's products.
+
+## Learning archive
+Coursework remains available separately: [Iris TFLite](https://github.com/Ikboloy/iris-tflite-classifier), [Student Admission Analysis](https://github.com/Ikboloy/Student-Admission-Analysis), and [Git practice](https://github.com/Ikboloy/GitPractice).
