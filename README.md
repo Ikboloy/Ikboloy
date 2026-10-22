@@ -29,6 +29,7 @@ Become a DevOps Engineer and AI Engineer.
 
 | Project | Focus | Source |
 | --- | --- | --- |
+| Rhythm AI | Personalized break-reminder research prototype | [Code](projects/rhythm-ai) |
 | NeuroSignal AI | Synthetic rhythm classification and evaluation | [Code](https://github.com/Ikboloy/Ikboloy/tree/main/projects/neurosignal-ai) |
 | Document Assistant | PDF retrieval and source evidence | [Code](https://github.com/Ikboloy/document-assistant) |
 | ModelScope | Prediction monitoring and feature drift | [Code](https://github.com/Ikboloy/ai-model-monitoring) |

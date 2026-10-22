@@ -1,0 +1,19 @@
+'use strict';
+const $=id=>document.getElementById(id), KEY='rhythm-ai-v1';
+let state={version:1,events:[],active:null};
+try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&saved.version===1&&Array.isArray(saved.events))state=saved;}catch{$('status').textContent='Saqlangan ma’lumotni o‘qib bo‘lmadi. Eksport va saqlashni tekshiring.';}
+const id=()=>crypto.randomUUID();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch{$('status').textContent='Saqlash imkoni yo‘q! Sessiya yopilishidan oldin JSON yuklab oling.';}render();}
+function add(type,extra={}){const event={id:id(),type,at:new Date().toISOString(),...extra};state.events.push(event);return event;}
+function render(){const active=state.active;$('start').disabled=!!active;for(const k of ['break','stop'])$(k).disabled=!active;for(const k of ['energy','load'])$(k).disabled=!!active;$('prompt').hidden=!(active&&active.promptId&&!active.answered);$('plan').textContent=active?`${active.arm==='fixed'?'Qat’iy':'Moslashuvchi'} · ${active.minutes} daqiqa. ${active.reason}`:'Boshlashga tayyor.';$('report').replaceChildren();for(const arm of ['fixed','adaptive']){const r=Rhythm.summary(state.events,arm),tr=document.createElement('tr');for(const value of [arm==='fixed'?'Qat’iy':'Moslashuvchi',r.shown,r.accepted,r.declined,r.unanswered]){const td=document.createElement('td');td.textContent=value;tr.append(td);}$('report').append(tr);}$('count').textContent=`Jami ${state.events.filter(x=>x.type==='session').length} sessiya · ${state.events.filter(x=>x.type==='break').length} tanaffus`;$('clock').textContent=active?elapsed(active):'00:00';}
+function elapsed(a){const s=Math.max(0,Math.floor((Date.now()-a.started)/1000));return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;}
+$('start').onclick=()=>{const arm=crypto.getRandomValues(new Uint32Array(1))[0]%2?'adaptive':'fixed';const energy=Number($('energy').value),policy=Rhythm.recommend(state.events,energy,arm);const e=add('session',{arm,energy,workload:$('load').value,policyVersion:'heuristic-v1',...policy});state.active={sessionId:e.id,started:Date.now(),arm,...policy,promptId:null,answered:false};save();};
+function finish(takeBreak){const a=state.active;if(!a)return;add(takeBreak?'break':'end',{sessionId:a.sessionId,arm:a.arm,workMinutes:(Date.now()-a.started)/60000});state.active=null;save();}
+$('break').onclick=()=>finish(true);$('stop').onclick=()=>finish(false);
+function respond(choice){const a=state.active;if(!a||!a.promptId||a.answered)return;add('response',{sessionId:a.sessionId,promptId:a.promptId,arm:a.arm,choice});a.answered=true;if(choice==='accept')finish(true);else save();}
+$('accept').onclick=()=>respond('accept');$('decline').onclick=()=>respond('decline');
+function tick(){const a=state.active;if(!a)return;$('clock').textContent=elapsed(a);if(!document.hidden&&!a.promptId&&Date.now()-a.started>=a.minutes*60000){a.promptId=add('prompt',{sessionId:a.sessionId,arm:a.arm,scheduledAt:new Date(a.started+a.minutes*60000).toISOString()}).id;save();}}
+setInterval(tick,1000);document.addEventListener('visibilitychange',tick);
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify({...state,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='rhythm-ai-private-data.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+$('erase').onclick=()=>{if(confirm('Barcha sessiya va qaydlar o‘chirilsinmi? Avval JSON yuklab olishingiz mumkin.')){state={version:1,events:[],active:null};save();$('status').textContent='Qaydlar o‘chirildi.';}};
+window.addEventListener('storage',e=>{if(e.key===KEY){try{const incoming=JSON.parse(e.newValue);if(incoming?.version===1&&Array.isArray(incoming.events)){state=incoming;render();}}catch{}}});render();tick();
