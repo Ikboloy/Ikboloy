@@ -8,6 +8,7 @@ Computer Engineering graduate of **Keimyung University**, based in South Korea. 
 
 | Project | What it demonstrates | Evidence |
 | --- | --- | --- |
+| [ChromaCount](projects/chromacount) | Image question answering: CV baseline and optional local VLM | 72 synthetic questions; per-question results |
 | [Document Assistant](https://github.com/Ikboloy/document-assistant) | PDF retrieval, source-page exports and optional cited AI answers | 13 tests; reproducible EN/KR retrieval benchmark |
 | [ModelScope](https://github.com/Ikboloy/ai-model-monitoring) | Prediction API, latency/error monitoring, PSI drift and CSV/JSON reports | 11 backend tests; frontend build; held-out Iris result 40/45 |
 | [NeuroSignal AI](projects/neurosignal-ai) | Interactive synthetic signal analysis and baseline comparison | 9 tests; 76.88% RF accuracy on a high-noise synthetic stress set |
