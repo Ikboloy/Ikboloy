@@ -1,10 +1,24 @@
 # Hi, I'm Sobirova Ikboloy
 
-Computer Engineering graduate of **Keimyung University**, based in South Korea. I build practical AI applications with reproducible tests, visible evidence and documented limitations.
+Computer Engineering graduate of **Keimyung University**, based in South Korea. My independent research focuses on **Computer Vision, stereo depth estimation and confidence-aware 3D perception**, with a long-term interest in assistive AI. I also build LLM applications and ML monitoring tools.
 
 [Portfolio](https://ikboloy.github.io/) · [Project details](https://ikboloy.github.io/projects/) · [Email](mailto:sobirovaiqbola4@gmail.com)
 
-## Featured applications
+## Research focus — NeuroSense AI
+
+### [NeuroSense AI: confidence-aware stereo depth](https://github.com/Ikboloy/NeuroSense-AINeuroSense-AI)
+
+How can stereo depth estimates expose their errors and unknown regions before they are used in assistive perception?
+
+- **Current software:** disparity-to-depth conversion, signed left–right consistency checks, disparity error metrics and near-surface analysis.
+- **Reproducibility:** a packaged Chess1 evaluation command, archived metrics and an opt-in dataset regression test. Middlebury data must be obtained separately.
+- **Research stage:** early offline research software. Assistive navigation and haptic feedback are future goals; no user study or pedestrian safety validation is claimed.
+
+[Source and installation](https://github.com/Ikboloy/NeuroSense-AINeuroSense-AI) · [Chess1 reproduction guide](https://github.com/Ikboloy/NeuroSense-AINeuroSense-AI/blob/main/docs/CHESS1_PACKAGE_REPRODUCTION.md) · [Research preprint on Zenodo](https://doi.org/10.5281/zenodo.24299509)
+
+The Zenodo record is a **preprint**, not a peer-reviewed journal publication. This is my independent personal research.
+
+## Supporting AI applications
 
 | Project | What it demonstrates | Evidence |
 | --- | --- | --- |
@@ -36,8 +50,22 @@ A working browser prototype for a future study of break-reminder timing. Self-re
 
 [Run locally](projects/rhythm-ai#run) · [Protocol](projects/rhythm-ai/PROTOCOL.md)
 
-## Engineering focus
-Python · JavaScript/React · FastAPI · Streamlit · scikit-learn · SQLite · GitHub Actions
+## Research and engineering focus
+
+- **Computer Vision:** stereo matching, depth estimation, consistency checks and offline 3D evaluation.
+- **LLM applications:** document retrieval, source-page evidence and explicit evaluation limits.
+- **ML engineering:** prediction APIs, monitoring, reproducible experiments and automated tests.
+
+Python · OpenCV · JavaScript/React · FastAPI · Streamlit · scikit-learn · SQLite · GitHub Actions
+
+## Next research milestones
+
+- Make installation and dataset-backed evaluation reproducible from a clean environment.
+- Compare depth error and retained-pixel coverage across several stereo scenes.
+- Document failure cases, parameters and runtime alongside results.
+- Explore haptic interaction only after the offline perception evaluation is established.
+
+These are planned milestones, not completed results.
 
 I currently work as a Developer at **주식회사 한국키네티코엔지니어링**. These are personal portfolio projects, not my employer's products.
 
