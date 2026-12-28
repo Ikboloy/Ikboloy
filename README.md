@@ -4,6 +4,12 @@ Computer Engineering graduate of **Keimyung University**, based in South Korea. 
 
 [Portfolio](https://ikboloy.github.io/) · [Project details](https://ikboloy.github.io/projects/) · [Email](mailto:sobirovaiqbola4@gmail.com)
 
+## Latest research · [AeroSense AI](https://github.com/Ikboloy/colab/tree/main/AeroSense)
+
+**Can flight history predict the next turbulence report?** I compared gradient boosting, LSTMs and Transformers on NOAA aircraft observations. In a June 2020 test, expanding the gradient boosting model’s history from 5 to 15 minutes raised five-minute recall from **33.4% to 36.8%** with the same 40 false positives. The harder problem remains: no model in the June comparison detected a positive report after 30 minutes without one.
+
+[Run the June experiment in Colab](https://colab.research.google.com/github/Ikboloy/colab/blob/main/AeroSense/AeroSense_29.ipynb) · [Explore all 29 experiments](https://github.com/Ikboloy/colab/tree/main/AeroSense) · [See where the models fail](https://github.com/Ikboloy/colab/blob/main/AeroSense/AeroSense_27.ipynb)
+
 ## Featured experiment · [Chessboard Vision](https://github.com/Ikboloy/chessboard-vision)
 
 How much accuracy does a larger model buy on a CPU? On **107 pieces from 8 photos**, ResNet18 recognized 104, MobileNetV3-Small 102, and my 10,328-parameter CNN 101. I kept the small CNN for the local app: its median inference time was 0.19 ms per crop versus 9.42 ms for ResNet18 on the test CPU. This measures labeled crops, not whole boards.
