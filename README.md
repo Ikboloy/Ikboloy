@@ -8,6 +8,8 @@ Computer Engineering graduate of **Keimyung University**, based in South Korea. 
 
 **Can flight history predict the next turbulence report?** I compared gradient boosting, LSTMs and Transformers on NOAA aircraft observations. In a June 2020 test, expanding the gradient boosting model’s history from 5 to 15 minutes raised five-minute recall from **33.4% to 36.8%** with the same 40 false positives. The harder problem remains: no model in the June comparison detected a positive report after 30 minutes without one.
 
+[Interactive dashboard](https://ikboloy.github.io/aero29.html) · [Hugging Face Space](https://huggingface.co/spaces/Ikbola/AeroSense-29) · [Working paper](https://github.com/Ikboloy/colab/blob/main/AeroSense/working-paper-29.md)
+
 [Run the June experiment in Colab](https://colab.research.google.com/github/Ikboloy/colab/blob/main/AeroSense/AeroSense_29.ipynb) · [Explore all 29 experiments](https://github.com/Ikboloy/colab/tree/main/AeroSense) · [See where the models fail](https://github.com/Ikboloy/colab/blob/main/AeroSense/AeroSense_27.ipynb)
 
 ## Featured experiment · [Chessboard Vision](https://github.com/Ikboloy/chessboard-vision)
